@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Mercer Simulator · Macon, Georgia</title>
+    <meta name="description" content="Walk the Mercer University campus in Macon, Georgia in this unofficial 3D simulator." />
+    <link rel="icon" href="https://devbot6.github.io/MercerUniSim/paw.svg" />
+    <style>
+      html, body, iframe { margin: 0; width: 100%; height: 100%; border: 0; display: block; }
+      body { background: #fffdf5; overflow: hidden; }
+    </style>
+  </head>
+  <body>
+    <!-- Follow the GitHub Pages build so every campus update reaches both public addresses. -->
+    <iframe
+      title="Explore Mercer University in 3D"
+      src="https://devbot6.github.io/MercerUniSim/"
+      allow="fullscreen"
+      autofocus
+    ></iframe>
+    <script>
+      // Pre: the campus frame has loaded. Post: movement keys reach the game immediately.
+      function focusGame(event) {
+        event.currentTarget.focus();
+      }
+      document.querySelector("iframe").addEventListener("load", focusGame);
+    </script>
+  </body>
+</html>
